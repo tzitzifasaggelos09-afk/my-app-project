@@ -195,22 +195,25 @@ footer {
     border-radius: 8px;
 }
 
-.bacround-picker {
-  margin: 15px;
-}
-.backround-picker label {
-  bacround: #ffffff;
-  color:#174b91;
-  padding: 12px 20px;
-  border-radius: 10px;
-    cursor: pointer;
-    display: inlife-block;
-    font-weight: bold;
-}
-#bgUpload {
-  display: none;
+
+/* Μόνιμο background εφαρμογής */
+body {
+background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
+background-size: cover;
+background-position: center center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+min-height: 100vh;
 }
 
+/* Απενεργοποίηση επιλογής background */
+.background-picker {
+display: none !important;
+}
+
+#bgUpload {
+display: none !important;
+}
 
 
 
