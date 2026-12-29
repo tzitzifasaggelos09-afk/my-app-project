@@ -189,10 +189,10 @@ footer {
 }
 
 .photo {
-    width: 120px;
-    height: 10px;
+    width: 130px;
+    height: 40px;
     object-fit: cover;
-    border-radius: 3px;
+    border-radius: 8px;
 }
 
 .bacround-picker {
