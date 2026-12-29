@@ -16,3 +16,10 @@ document.querySelector(".demo-card").style.backgroundPosition = "center";
 reader.readAsDataURL(file);
 }
 });
+
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("/service-worker.js")
+.catch((error) => console.error("Service Worker error:", error));
+});
+}
