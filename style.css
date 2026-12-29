@@ -10,24 +10,16 @@ body {
   padding: 20px 12px;
 }
 
-/* Μόνιμο background εφαρμογής */
-body {
-background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
-background-size: cover;
-background-position: center center;
-background-repeat: no-repeat;
-background-attachment: fixed;
-min-height: 100vh;
+.demo-card {
+  position: relative;
+  max-width: 430px;
+  margin: 20px auto;
+  background: #1556a5;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #78b9ed;
 }
 
-/* Απενεργοποίηση επιλογής background */
-.background-picker {
-display: none !important;
-}
-
-#bgUpload {
-display: none !important;
-}
 
 .demo-stamp {
   text-align: center;
