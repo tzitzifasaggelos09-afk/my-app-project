@@ -15,6 +15,7 @@ body {
   max-width: 430px;
   margin: 20px auto;
   background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
+  background-size: contain;
   border-radius: 18px;
   overflow: hidden;
   border: 1px solid #78b9ed;
