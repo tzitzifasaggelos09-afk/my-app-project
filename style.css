@@ -394,3 +394,31 @@ body {
   background-repeat: no-repeat;
   background-attachment: fixed;
 }
+
+
+.demo-card {
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+  background-image: none !important;
+}
+
+.fixed-background {
+  position: absolute;
+  inset: 0;
+  background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.card-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
