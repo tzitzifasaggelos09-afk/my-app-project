@@ -541,3 +541,23 @@ top: 92px !important;
 .buttons {
 margin-top: 20px;
 }
+
+/* ΚΑΝΟΝΙΚΗ ΚΥΛΙΣΗ ΧΩΡΙΣ ΕΛΑΣΤΙΚΟ ΤΡΑΒΗΓΜΑ */
+
+html,
+body {
+overscroll-behavior-y: none;
+background-color: #5599df;
+}
+
+.demo-card {
+overscroll-behavior: none;
+}
+
+.card-content {
+overflow-y: auto;
+overflow-x: hidden;
+-webkit-overflow-scrolling: touch;
+overscroll-behavior-y: none;
+touch-action: pan-y;
+}
