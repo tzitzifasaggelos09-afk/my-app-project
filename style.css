@@ -265,11 +265,4 @@ letter-spacing: 2px;
 }
 
 
-.apple-wallet-image {
-width: 200px;
-height: auto;
-display: block;
-margin: 15px auto;
-object-fit: contain;
-cursor: default;
-}
+
