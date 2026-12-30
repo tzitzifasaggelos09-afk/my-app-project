@@ -265,4 +265,57 @@ letter-spacing: 2px;
 }
 
 
+/* FULL WIDTH IPHONE DISPLAY */
+
+html {
+width: 100%;
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+}
+
+body {
+width: 100%;
+margin: 0;
+padding: 0;
+overflow-x: hidden;
+overflow-y: auto;
+min-height: 100vh;
+min-height: 100dvh;
+-webkit-overflow-scrolling: touch;
+}
+
+.demo-card {
+position: relative;
+width: 100%;
+max-width: none;
+min-height: 100vh;
+min-height: 100dvh;
+height: auto;
+margin: 0;
+border-radius: 0;
+border-left: none;
+border-right: none;
+overflow: hidden;
+background-size: 100% 100%;
+background-position: center top;
+background-repeat: no-repeat;
+}
+
+/* ΚΑΤΑΚΟΡΥΦΗ ΚΥΛΙΣΗ */
+main {
+padding: 20px;
+}
+
+footer {
+padding-bottom: max(15px, env(safe-area-inset-bottom));
+}
+
+/* IPHONE */
+@media screen and (max-width: 600px) {
+.demo-card {
+width: 100%;
+max-width: none;
+}
+}
 
