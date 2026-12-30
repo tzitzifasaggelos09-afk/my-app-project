@@ -490,6 +490,27 @@ font-family: 'Roboto Condensed', sans-serif;
 font-weight: 400;
 }
 
+/* ΜΕΓΑΛΥΤΕΡΟ ΒΕΛΑΚΙ ΚΑΙ ΤΡΕΙΣ ΤΕΛΕΙΕΣ */
+
+.demo-card header {
+font-size: 18px;
+}
+
+.demo-card header span:first-child {
+font-size: 38px;
+font-weight: 400;
+line-height: 1;
+transform: scale(1.2);
+}
+
+.demo-card header span:last-child {
+font-size: 32px;
+font-weight: bold;
+line-height: 1;
+transform: scale(1.2);
+}
+
+
 /* ΜΙΚΡΟΤΕΡΑ ΚΟΥΤΑΚΙΑ ΚΑΙ ΧΑΜΗΛΟΤΕΡΗ ΦΩΤΟΓΡΑΦΙΑ */
 
 /* Φωτογραφία */
