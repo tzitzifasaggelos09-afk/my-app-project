@@ -5,7 +5,8 @@
 
 body {
   margin: 0;
-  background: #5599df;
+  background-color: #5599df;
+}
   font-family: Arial, sans-serif;
   color: white;
   padding: 20px 12px;
