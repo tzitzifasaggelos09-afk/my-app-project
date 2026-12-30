@@ -237,7 +237,11 @@ flex-shrink: 0;
 background: #050505;
 color: white;
 border: 1.5px solid #888;
-font-weight: 700;
+font-family: inherit;
+font-size: 15px;
+font-weight: 500;
+line-height: 1.2;
+letter-spacing: normal;
 }
 
 .wallet-icon {
@@ -255,8 +259,24 @@ to bottom,
 #eee 75%
 );
 color: white;
-font-size: 26px;
+font-size: 25px;
 }
+
+.wallet-text {
+font-family: inherit;
+font-size: 15px;
+font-weight: 500;
+line-height: 1.2;
+text-align: left;
+}
+
+.wallet-text small {
+display: block;
+font-size: 10px;
+font-weight: 500;
+color: #ccc;
+}
+
 
 .demo-label {
 margin-top: 12px;
