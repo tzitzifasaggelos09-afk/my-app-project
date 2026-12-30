@@ -561,3 +561,25 @@ overflow-x: hidden;
 overscroll-behavior-y: none;
 touch-action: pan-y;
 }
+
+
+.demo-code {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 12px;
+color: white;
+font-size: 13px;
+font-weight: 600;
+padding: 22px 10px 12px;
+text-align: center;
+}
+
+.demo-notice {
+text-align: center;
+color: #b9d8ff;
+font-size: 12px;
+font-weight: 500;
+line-height: 1.8;
+padding-bottom: 25px;
+}
