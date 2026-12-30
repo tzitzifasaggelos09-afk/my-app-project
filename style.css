@@ -363,3 +363,15 @@ letter-spacing: 0.4px;
   object-fit: contain;
   display: block;
 }
+
+html,
+body {
+  overflow-x: hidden;
+  overscroll-behavior-y: none;
+}
+
+.demo-card {
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: clip;
+}
