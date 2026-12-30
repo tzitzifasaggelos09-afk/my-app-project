@@ -191,8 +191,8 @@ footer {
 }
 
 .photo {
-    width: 130px;
-    height: 80px;
+    width: 140px;
+    height: 60px;
     object-fit: contain;
     border-radius: 8px;
 }
