@@ -532,3 +532,12 @@ font-size: 14px;
 line-height: 1.15;
 }
 
+/* ΑΚΟΜΑ ΛΙΓΟ ΠΙΟ ΚΑΤΩ */
+
+.photo {
+top: 92px !important;
+}
+
+.buttons {
+margin-top: 20px;
+}
