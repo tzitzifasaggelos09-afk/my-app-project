@@ -356,3 +356,10 @@ font-size: 23px;
 font-weight: 600;
 letter-spacing: 0.4px;
 }
+
+.wallet-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
