@@ -16,7 +16,9 @@ body {
   max-width: 430px;
   margin: 20px auto;
   background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
-  background-size: contain;
+  background-size: cover;
+background-position: center center;
+background-repeat: no-repeat;
   border-radius: 18px;
   overflow: hidden;
   border: 1px solid #78b9ed;
@@ -319,9 +321,10 @@ border-radius: 0;
 border-left: none;
 border-right: none;
 overflow: hidden;
-background-size: 100% 100%;
-background-position: center top;
+background-size: cover;
+background-position: center center;
 background-repeat: no-repeat;
+background-attachment: fixed;
 }
 
 /* ΚΑΤΑΚΟΡΥΦΗ ΚΥΛΙΣΗ */
@@ -374,4 +377,20 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   overflow: clip;
+}
+
+
+
+.demo-card {
+  background-attachment: scroll;
+  background-size: cover;
+  background-position: center center;
+}
+
+body {
+  background-image: url("./AD580381-2727-4FAC-869A-AFA3586902A4.png");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
