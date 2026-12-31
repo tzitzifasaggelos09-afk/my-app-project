@@ -604,3 +604,9 @@ font-weight: 500;
 line-height: 1.8;
 padding-bottom: 25px;
 }
+
+/* ΜΙΚΡΟΤΕΡΗ ΗΜΕΡΟΜΗΝΙΑ */
+
+.intro h3 {
+font-size: 21px;
+}
