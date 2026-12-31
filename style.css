@@ -649,3 +649,16 @@ display: block;
 .qr-window button {
 margin-top: 15px;
 }
+
+
+/* ΑΠΕΝΕΡΓΟΠΟΙΗΣΗ DOUBLE TAP ZOOM */
+
+html,
+body {
+touch-action: pan-y;
+}
+
+button,
+.action {
+touch-action: manipulation;
+}
