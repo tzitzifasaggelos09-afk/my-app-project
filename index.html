@@ -84,7 +84,7 @@ alt="Φωτογραφία"
     
   
     
-    <div class="action">
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
 <svg viewBox="0 0 40 40">
 <path d="M3 3h12v12H3z M25 3h12v12H25z M3 25h12v12H3z" fill="none" stroke="currentColor" stroke-width="3"/>
 <path d="M7 7h4v4H7z M29 7h4v4h-4z M7 29h4v4H7z M23 23h5v5h-5z M32 24h5v5h-5z M24 33h4v4h-4z" fill="currentColor"/>
@@ -93,7 +93,7 @@ alt="Φωτογραφία"
 </div>
 
    
-    <div class="action">
+    <div class="action" onclick="showQR()" style="cursor:pointer;">
 <svg viewBox="0 0 40 40">
 <path d="M4 13V4h9 M27 4h9v9 M36 27v9h-9 M13 36H4v-9" fill="none" stroke="currentColor" stroke-width="2.5"/>
 <path d="M11 11h7v7h-7z M25 11h5v5h-5z M11 25h7v7h-7z M23 23h5v5h-5z" fill="none" stroke="currentColor" stroke-width="2"/>
@@ -161,10 +161,11 @@ alt="Φωτογραφία"
     
 
     <div id="qr" hidden>
-      <h3>Δοκιμαστικό QR</h3>
-      <div class="fakeqr">▦ ▤ ▦<br>▤ ▦ ▤<br>▦ ▤ ▦</div>
-      <button onclick="hideQR()">Κλείσιμο</button>
-    </div>
+<div class="qr-window">
+<img src="qr-code.jpeg" alt="Δοκιμαστικό QR">
+<button onclick="hideQR()">Κλείσιμο</button>
+</div>
+</div>
   </main>
 
 
