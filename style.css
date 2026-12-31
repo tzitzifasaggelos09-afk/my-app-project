@@ -610,3 +610,42 @@ padding-bottom: 25px;
 .intro h3 {
 font-size: 21px;
 }
+
+
+/* ΠΑΡΑΘΥΡΟ QR */
+
+#qr {
+position: fixed;
+inset: 0;
+z-index: 9999;
+background: rgba(0, 0, 0, 0.85);
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 20px;
+margin: 0;
+border-radius: 0;
+}
+
+#qr[hidden] {
+display: none !important;
+}
+
+.qr-window {
+width: 100%;
+max-width: 350px;
+background: white;
+padding: 15px;
+border-radius: 15px;
+text-align: center;
+}
+
+.qr-window img {
+width: 100%;
+height: auto;
+display: block;
+}
+
+.qr-window button {
+margin-top: 15px;
+}
