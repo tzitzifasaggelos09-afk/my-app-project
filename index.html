@@ -160,10 +160,9 @@ alt="Φωτογραφία"
 
     
 
-    <div id="qr" hidden>
-<div class="qr-window">
+    <div id="qr" hidden onclick="hideQR()">
+<div class="qr-window" onclick="event.stopPropagation()">
 <img src="qr-code.jpeg" alt="Δοκιμαστικό QR">
-<button onclick="hideQR()">Κλείσιμο</button>
 </div>
 </div>
   </main>
